@@ -1,0 +1,57 @@
+# Build directories
+/build/
+/out/
+cmake-build-*/
+
+# Advent of code specific: don't share the input files
+/inputs/
+
+# CMake / Ninja generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+install_manifest.txt
+Makefile
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.pch
+*.pcm
+*.d
+
+# IDE and tooling caches
+.cache/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
