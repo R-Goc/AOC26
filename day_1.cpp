@@ -18,7 +18,6 @@ int main() {
   try {
     auto nums = text
                 | std::views::split('\n')
-                | std::views::transform(ToStringView{})
                 | std::views::filter(NotEmpty{})
                 | std::views::transform(ParseNum{})
                 | std::ranges::to<std::vector>();
